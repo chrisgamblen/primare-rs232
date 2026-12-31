@@ -1,0 +1,25 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "description": "Choose the serial port the amplifier is on. For ser2net on another computer, choose to enter it manually and use socket://IP:PORT.",
+        "data": { "device": "Serial port" }
+      }
+    },
+    "error": {
+      "cannot_connect": "The serial port could not be opened.",
+      "no_answer": "The port opened, but no Primare amplifier answered. Check that it is switched on."
+    },
+    "abort": { "already_configured": "This amplifier is already set up." }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Inputs",
+        "description": "List the inputs to show, one per line, such as \"6 = Roon\". Leave it empty to show the ones you renamed on the amplifier. Numbers: 1-5 analogue, 6 media board, 7-10 digital, 11 PC, 12 Bluetooth.",
+        "data": { "inputs": "Inputs" }
+      }
+    },
+    "error": { "bad_inputs": "Write one input per line as number = name, with numbers 1 to 12 and no repeated names." }
+  }
+}
