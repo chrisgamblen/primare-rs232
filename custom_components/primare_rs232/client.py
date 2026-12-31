@@ -232,9 +232,8 @@ class PrimareClient:
 
     @property
     def shown_inputs(self) -> dict[int, str]:
-        """The inputs that were renamed on the amp, or all of them if none were."""
-        renamed = {n: name for n, name in self.names.items() if name != DEFAULT_NAMES[n]}
-        return renamed or self.names or DEFAULT_NAMES
+        """Every input the amp has, by the name stored in it."""
+        return self.names or DEFAULT_NAMES
 
     async def set(self, variable: int, value: int) -> None:
         """Set a variable to a value."""

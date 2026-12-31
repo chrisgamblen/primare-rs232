@@ -42,7 +42,7 @@ The amplifier must have mains power, but can be in standby.
 
 ## Inputs
 
-If you have renamed any inputs in the amplifier's menu, only those are shown. Otherwise all of them are. To choose or name them yourself, open **Configure** on the integration and list them, one per line:
+Every input is shown, using the names stored in the amplifier. To show only some, or to use other names, open **Configure** on the integration and list them, one per line:
 
 ```
 4 = TV

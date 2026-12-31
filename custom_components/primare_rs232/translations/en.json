@@ -16,7 +16,7 @@
     "step": {
       "init": {
         "title": "Inputs",
-        "description": "List the inputs to show, one per line, such as \"6 = Roon\". Leave it empty to show the ones you renamed on the amplifier. Numbers: 1-5 analogue, 6 media board, 7-10 digital, 11 PC, 12 Bluetooth.",
+        "description": "List the inputs to show, one per line, such as \"6 = Roon\". Leave it empty to show every input, with the names stored in the amplifier. Numbers: 1-5 analogue, 6 media board, 7-10 digital, 11 PC, 12 Bluetooth.",
         "data": { "inputs": "Inputs" }
       }
     },

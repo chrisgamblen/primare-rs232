@@ -10,5 +10,5 @@
   "issue_tracker": "https://github.com/chrisgamblen/primare-rs232/issues",
   "loggers": ["custom_components.primare_rs232"],
   "requirements": [],
-  "version": "0.1.0"
+  "version": "0.1.1"
 }

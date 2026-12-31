@@ -95,7 +95,7 @@ async def test_control(hass):
     e = await add(hass, amp)
     s = await until(hass, lambda s: s.attributes.get("source") == "TV")
     assert s.state == "on" and s.attributes["volume_level"] == 0.16  # 16 is DLE
-    assert s.attributes["source_list"] == ["TV", "ROON"]
+    assert s.attributes["source_list"] == ["IN1", "IN2", "IN3", "TV", "ROON", "MEDIA", "DIG1", "DIG2", "DIG3", "DIG4", "PC"]
     assert s.attributes["is_volume_muted"] is False
     await call(hass, "volume_set", volume_level=0.95); assert amp.v[3] == 79
     await call(hass, "volume_set", volume_level=0.16); assert amp.v[3] == 16
